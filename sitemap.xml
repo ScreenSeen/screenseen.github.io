@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://screenseen.github.io/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/"/></url>
-  <url><loc>https://screenseen.github.io/ru/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/"/></url>
-  <url><loc>https://screenseen.github.io/privacy/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/privacy/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/privacy/"/></url>
-  <url><loc>https://screenseen.github.io/ru/privacy/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/privacy/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/privacy/"/></url>
-  <url><loc>https://screenseen.github.io/support/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/support/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/support/"/></url>
-  <url><loc>https://screenseen.github.io/ru/support/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/support/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/support/"/></url>
-  <url><loc>https://screenseen.github.io/terms/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/terms/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/terms/"/></url>
-  <url><loc>https://screenseen.github.io/ru/terms/</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://screenseen.github.io/terms/"/><xhtml:link rel="alternate" hreflang="ru" href="https://screenseen.github.io/ru/terms/"/></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://screenseen.github.io/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://screenseen.github.io/privacy/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://screenseen.github.io/support/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://screenseen.github.io/terms/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>

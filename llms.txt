@@ -1,20 +1,20 @@
 # ScreenSeen
 
-> ScreenSeen turns the screenshots you take during the day into a short recap: a timeline of morning, afternoon, evening and night, with important moments at the top, unanswered questions marked, and dates, addresses, phone numbers and amounts picked out of the text. Apple's Vision framework reads the screenshots and Gemma 4 E2B, a language model from Google, writes the recap, both on the device. No servers, no account, no analytics, no tracking. Recaps can sync between iPhone, iPad and Mac through the user's personal iCloud, if the user chooses that on first launch.
+> ScreenSeen turns the screenshots you take into a short recap of the day: moments from morning to night, the important ones at the top, unanswered questions flagged, and dates, addresses, phone numbers and amounts picked out of the text. Apple's Vision framework reads the screenshots and Gemma 4 E2B, a language model from Google, writes the recap, both on the device. No account, no analytics, no tracking. Recaps sync between the user's iPhone, iPad and Mac through their own iCloud.
 
 ## Get it
 
-- Coming soon to the App Store for iPhone and iPad (iOS and iPadOS 18 or later) and Mac (macOS 15 or later). The on-device model takes about 3.4 GB.
-- Free for 7 days (the in-app purchase 7-Day Trial), then a one-time purchase of the full version. After the trial, recaps already made stay visible.
+- Coming soon to the App Store for iPhone (iOS 26 or later), iPad (iPadOS 26 or later) and Mac (macOS 26 or later).
+- The model is a 2.6 GB download from Apple after install.
+- Free for 7 days, then a one-time purchase of the full version. Recaps already made stay visible without it.
 - Languages: English and Russian.
 
 ## Pages
 
-- [Home](https://screenseen.github.io/): what it does, getting started, what you need.
+- [Home](https://screenseen.github.io/): what it does and what you need.
 - [Support](https://screenseen.github.io/support/): common questions and contact.
 - [Privacy Policy](https://screenseen.github.io/privacy/): what the app reads, keeps and syncs.
 - [Terms of Use](https://screenseen.github.io/terms/): license, trial and full version, open-source licenses.
-- Russian versions: https://screenseen.github.io/ru/
 
 ## Contact
 
