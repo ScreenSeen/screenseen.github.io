@@ -62,8 +62,6 @@ header.site { position: relative; display: flex; align-items: center; gap: 28px;
 header.site nav { display: flex; gap: 26px; margin-left: auto; font-size: 15px; }
 header.site nav a { color: var(--muted); text-decoration: none; white-space: nowrap; }
 header.site nav a:hover, header.site nav a[aria-current] { color: var(--text); }
-.lang { font-size: 15px; color: var(--muted); text-decoration: none; white-space: nowrap; }
-.lang:hover { color: var(--text); }
 .menu-btn { display: none; width: 44px; height: 44px; margin-right: -12px; padding: 0; border: 0; background: none; color: var(--text); cursor: pointer; align-items: center; justify-content: center; }
 .menu-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 .theme-btn { flex: none; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
@@ -178,8 +176,6 @@ footer.site .tm { margin-left: auto; max-width: 430px; font-size: 13px; line-hei
     padding: 4px 20px 12px; background: var(--bg); border-bottom: 1px solid var(--frame); font-size: 17px;
   }
   header.site.open nav a { padding: 11px 0; color: var(--text); }
-  header.site .lang { display: none; }
-  header.site.open nav .lang-m { display: block; }
   main section, .doc h2, .doc h3 { scroll-margin-top: 16px; }
 
   .hero { grid-template-columns: 1fr; gap: 8px; padding-top: 20px; }
@@ -210,7 +206,6 @@ footer.site .tm { margin-left: auto; max-width: 430px; font-size: 13px; line-hei
   .doc .lead { font-size: 18px; }
   .doc-page footer.site { margin-top: 64px; }
 }
-.lang-m { display: none; }
 
 @media (prefers-reduced-motion: no-preference) {
   .btn, .theme-btn { transition: background-color .15s ease; }

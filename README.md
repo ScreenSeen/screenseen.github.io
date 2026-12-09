@@ -11,6 +11,8 @@ It gives the App Store the three addresses it asks for, and the paywall its two 
 | Privacy Policy URL | `/privacy/` | `/ru/privacy/` |
 | Terms («Условия») | `/terms/` | `/ru/terms/` |
 
+English is the default. A short script at the top of every page picks the language from the system: if the browser's first language starts with `ru`, the English page replaces itself with the same page under `/ru/`; on any other system a Russian page switches to the English one. There is no language switch on the pages (the app has none either). `hreflang` links stay for search engines. Search crawlers that run scripts with an English locale are sent from `/ru/` to the English pages, so the Russian pages may show up less in search.
+
 Plain static pages, no build step. To look at them locally: `python3 -m http.server` in this folder, then open http://localhost:8000/.
 
 ## Before it goes live
