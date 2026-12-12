@@ -4,7 +4,8 @@
 
 ## Get it
 
-- Coming soon to the App Store for iPhone (iOS 26 or later), iPad (iPadOS 26 or later) and Mac (macOS 26 or later).
+- On the App Store for iPhone (iOS 26 or later) and iPad (iPadOS 26 or later): https://apps.apple.com/app/id6844810073
+- The Mac version (macOS 26 or later) is coming soon.
 - The model is a 2.6 GB download from Apple after install.
 - Free for 7 days, then a one-time purchase of the full version. Recaps already made stay visible without it.
 - It reads only screenshots unless you turn on all photos in Settings. On a Mac it can also read the folder where macOS saves screenshots.

@@ -47,8 +47,6 @@ p, li, dd { text-wrap: pretty; }
 .btn.p { background: var(--btn); color: var(--btntext); }
 .btn.s { background: var(--raise); color: var(--text); }
 .btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.soon { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 20px; border-radius: 22px; background: var(--raise); font-weight: 600; font-size: 15px; }
-.soon::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--dot); }
 @media (hover: hover) {
   .btn.p:hover { background: color-mix(in srgb, var(--btn) 88%, #000); }
   .btn.s:hover { background: color-mix(in srgb, var(--raise) 86%, var(--text)); }
