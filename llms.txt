@@ -1,6 +1,6 @@
 # ScreenSeen
 
-> ScreenSeen turns the screenshots you take into a short recap of the day: moments from morning to night, the important ones at the top, unanswered questions flagged, and dates, addresses, phone numbers and amounts picked out of the text. Apple's Vision framework reads the screenshots and Gemma 4 E2B, a language model from Google, writes the recap, both on the device. No account, no analytics, no tracking. Recaps sync between the user's iPhone, iPad and Mac through their own iCloud.
+> ScreenSeen turns the screenshots you take into a short recap of the day: moments from morning to night, the important ones at the top, unanswered questions flagged, and dates, addresses, phone numbers and amounts picked out of the text. The user can search recaps by their words and by those details, and go through old screenshots one card at a time in Screenshot Review to delete or keep them. The recaps stay. Apple's Vision framework reads the screenshots and Gemma 4 E2B, a language model from Google, writes the recap, both on the device. No account, no analytics, no tracking. Recaps sync between the user's iPhone, iPad and Mac through their own iCloud.
 
 ## Get it
 
